@@ -1,0 +1,13 @@
+path: Traffic_Violation_YOLO_Final
+
+train: images/train
+val: images/val
+
+nc: 5
+
+names:
+  - no_helmet
+  - triple_riding
+  - signal_jump
+  - wrong_driving
+  - no_seat_belt
